@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #f1f5f2;
+    color: #1e2d24;
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+}
+
+/* Mountain ridge misty background texture */
+.himalayan-mist {
+  background-image: radial-gradient(circle at 50% -20%, rgba(79, 145, 110, 0.08) 0%, rgba(200, 220, 205, 0.4) 50%, rgba(241, 245, 242, 1) 100%);
+}
+
+/* Custom Organic Scrollbars */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(220, 230, 222, 0.3);
+  border-radius: 99px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(90, 130, 105, 0.25);
+  border-radius: 99px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: rgba(90, 130, 105, 0.4);
+}
+
+@keyframes spin-wheel {
+  0% { transform: rotateY(0deg); }
+  100% { transform: rotateY(360deg); }
+}
+.animate-spin-wheel {
+  animation: spin-wheel 4s cubic-bezier(0.2, 0.8, 0.2, 1) infinite;
+}
